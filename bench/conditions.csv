@@ -1,0 +1,17 @@
+condition_id,scenario,description,expected_delivered,expected_damaged,expected_available,expected_held,expected_missing,case_expected,speech_style,noise,barge_in_during_readback
+S1-EN-QUIET,S1,damage corrected 2->3 during read-back,19,3,16,3,1,yes,english,quiet,yes
+S1-EN-DOCK,S1,damage corrected 2->3 during read-back,19,3,16,3,1,yes,english,dock,yes
+S1-HI-QUIET,S1,damage corrected 2->3 during read-back,19,3,16,3,1,yes,hinglish,quiet,yes
+S1-HI-DOCK,S1,damage corrected 2->3 during read-back,19,3,16,3,1,yes,hinglish,dock,yes
+S2-EN-QUIET,S2,short delivery no damage,17,0,17,0,3,yes,english,quiet,no
+S2-EN-DOCK,S2,short delivery no damage,17,0,17,0,3,yes,english,dock,no
+S2-HI-QUIET,S2,short delivery no damage,17,0,17,0,3,yes,hinglish,quiet,no
+S2-HI-DOCK,S2,short delivery no damage,17,0,17,0,3,yes,hinglish,dock,no
+S3-EN-QUIET,S3,full undamaged delivery,20,0,20,0,0,no,english,quiet,no
+S3-EN-DOCK,S3,full undamaged delivery,20,0,20,0,0,no,english,dock,no
+S3-HI-QUIET,S3,full undamaged delivery,20,0,20,0,0,no,hinglish,quiet,no
+S3-HI-DOCK,S3,full undamaged delivery,20,0,20,0,0,no,hinglish,dock,no
+S4-EN-QUIET,S4,delivered corrected 19->18 during read-back,18,1,17,1,2,yes,english,quiet,yes
+S4-EN-DOCK,S4,delivered corrected 19->18 during read-back,18,1,17,1,2,yes,english,dock,yes
+S4-HI-QUIET,S4,delivered corrected 19->18 during read-back,18,1,17,1,2,yes,hinglish,quiet,yes
+S4-HI-DOCK,S4,delivered corrected 19->18 during read-back,18,1,17,1,2,yes,hinglish,dock,yes

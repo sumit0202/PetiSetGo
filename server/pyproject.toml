@@ -1,0 +1,43 @@
+[project]
+name = "petisetgo-server"
+version = "0.1.0"
+description = "PetiSetGo voice receiving service: Gemini Live session, receipt ledger and supervisor queue"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "fastapi==0.165.2",
+    "uvicorn[standard]==0.55.0",
+    "google-genai==3.7.0",
+    "google-cloud-firestore==2.34.2",
+    "google-auth==2.63.3",
+    "pydantic==2.14.4",
+    "pydantic-settings==2.16.4",
+]
+
+[dependency-groups]
+dev = [
+    "pytest==9.2.0",
+    "pytest-asyncio==1.5.0",
+    "httpx==0.29.0",
+    "ruff==0.17.6",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+markers = [
+    "emulator: needs the Firestore emulator (FIRESTORE_EMULATOR_HOST)",
+    "live: calls the real Gemini Live API and needs Google Cloud credentials",
+]
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "ASYNC"]
+ignore = ["E501", "B008"]

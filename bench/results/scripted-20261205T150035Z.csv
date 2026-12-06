@@ -1,0 +1,17 @@
+condition_id,scenario,speech_style,noise,transport,database,status,expected,final,correct_first_pass,clarification_needed,tool_calls,tool_rejections,barge_in_observed,receipt_id,case_opened,receipts_for_shipment_after_retries,duplicate_posts,session_ms,commit_ms,notes,extra
+S1-EN-QUIET,S1,english,quiet,scripted,emulator,ran,19/3,19/3 -> 16/3/1,True,False,6,0,True,R-1042-85ND,True,1,0,3273.6,20.1,,"{""second_operation"": ""already_posted"", ""replay_same_receipt"": true}"
+S1-EN-DOCK,S1,english,dock,scripted,emulator,planned (needs live audio + noise mix),19/3,,,,0,0,,,,,,,,Typed text cannot exercise acoustic noise; run with bench/live_trial.py and a mixed clip.,{}
+S1-HI-QUIET,S1,hinglish,quiet,scripted,emulator,ran,19/3,19/3 -> 16/3/1,True,False,6,0,True,R-1042-VYAE,True,1,0,2930.3,21.1,,"{""second_operation"": ""already_posted"", ""replay_same_receipt"": true}"
+S1-HI-DOCK,S1,hinglish,dock,scripted,emulator,planned (needs live audio + noise mix),19/3,,,,0,0,,,,,,,,Typed text cannot exercise acoustic noise; run with bench/live_trial.py and a mixed clip.,{}
+S2-EN-QUIET,S2,english,quiet,scripted,emulator,ran,17/0,17/0 -> 17/0/3,True,False,4,0,,R-1042-RYAX,True,1,0,2210.0,19.9,,"{""second_operation"": ""already_posted"", ""replay_same_receipt"": true}"
+S2-EN-DOCK,S2,english,dock,scripted,emulator,planned (needs live audio + noise mix),17/0,,,,0,0,,,,,,,,Typed text cannot exercise acoustic noise; run with bench/live_trial.py and a mixed clip.,{}
+S2-HI-QUIET,S2,hinglish,quiet,scripted,emulator,ran,17/0,17/0 -> 17/0/3,True,False,4,0,,R-1042-BGR4,True,1,0,1915.6,21.2,,"{""second_operation"": ""already_posted"", ""replay_same_receipt"": true}"
+S2-HI-DOCK,S2,hinglish,dock,scripted,emulator,planned (needs live audio + noise mix),17/0,,,,0,0,,,,,,,,Typed text cannot exercise acoustic noise; run with bench/live_trial.py and a mixed clip.,{}
+S3-EN-QUIET,S3,english,quiet,scripted,emulator,ran,20/0,20/0 -> 20/0/0,True,False,4,0,,R-1042-C94H,False,1,0,1855.3,20.0,,"{""second_operation"": ""already_posted"", ""replay_same_receipt"": true}"
+S3-EN-DOCK,S3,english,dock,scripted,emulator,planned (needs live audio + noise mix),20/0,,,,0,0,,,,,,,,Typed text cannot exercise acoustic noise; run with bench/live_trial.py and a mixed clip.,{}
+S3-HI-QUIET,S3,hinglish,quiet,scripted,emulator,ran,20/0,20/0 -> 20/0/0,True,False,4,0,,R-1042-CDYN,False,1,0,1644.3,32.7,,"{""second_operation"": ""already_posted"", ""replay_same_receipt"": true}"
+S3-HI-DOCK,S3,hinglish,dock,scripted,emulator,planned (needs live audio + noise mix),20/0,,,,0,0,,,,,,,,Typed text cannot exercise acoustic noise; run with bench/live_trial.py and a mixed clip.,{}
+S4-EN-QUIET,S4,english,quiet,scripted,emulator,ran,18/1,18/1 -> 17/1/2,True,False,6,0,True,R-1042-GEGD,True,1,0,3196.7,26.6,,"{""second_operation"": ""already_posted"", ""replay_same_receipt"": true}"
+S4-EN-DOCK,S4,english,dock,scripted,emulator,planned (needs live audio + noise mix),18/1,,,,0,0,,,,,,,,Typed text cannot exercise acoustic noise; run with bench/live_trial.py and a mixed clip.,{}
+S4-HI-QUIET,S4,hinglish,quiet,scripted,emulator,ran,18/1,18/1 -> 17/1/2,True,False,6,0,True,R-1042-JYEF,True,1,0,2864.7,23.5,,"{""second_operation"": ""already_posted"", ""replay_same_receipt"": true}"
+S4-HI-DOCK,S4,hinglish,dock,scripted,emulator,planned (needs live audio + noise mix),18/1,,,,0,0,,,,,,,,Typed text cannot exercise acoustic noise; run with bench/live_trial.py and a mixed clip.,{}

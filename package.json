@@ -1,0 +1,17 @@
+{
+  "name": "petisetgo",
+  "private": true,
+  "description": "PetiSetGo: voice receiving for produce warehouses (Build with Gemini, Track 2)",
+  "scripts": {
+    "emulator": "firebase emulators:start --only firestore --project demo-petisetgo",
+    "test:server": "firebase emulators:exec --only firestore --project demo-petisetgo \"cd server && uv run python -m pytest -q\"",
+    "bench:scripted": "firebase emulators:exec --only firestore --project demo-petisetgo \"cd server && uv run python -m app.bench --out ../bench/results\"",
+    "seed": "cd server && uv run python -m app.seed seed",
+    "reset": "cd server && uv run python -m app.seed reset",
+    "api": "cd server && uv run python -m uvicorn app.main:app --host 127.0.0.1 --port 8000",
+    "web": "cd web && npm run dev"
+  },
+  "devDependencies": {
+    "firebase-tools": "15.37.0"
+  }
+}

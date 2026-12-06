@@ -1,0 +1,15 @@
+.git
+.tools
+.env
+.env.*
+**/node_modules
+**/.venv
+**/__pycache__
+**/.pytest_cache
+**/.ruff_cache
+web/dist
+bench/audio
+bench/results
+docs
+*.log
+live_smoke_*

@@ -1,0 +1,13 @@
+{
+  "date_utc": "2026-12-05T15:04:26.843728+00:00",
+  "sdk": "google-genai 3.7.0",
+  "project": "demo-petisetgo",
+  "model": "gemini-3.8-live",
+  "location": "us-central1",
+  "input": "text",
+  "steps": {
+    "reply_audio_bytes": 0
+  },
+  "ok": false,
+  "error": "DefaultCredentialsError: Your default credentials were not found. To set up Application Default Credentials, see https://cloud.google.com/docs/authentication/external/set-up-adc for more information."
+}

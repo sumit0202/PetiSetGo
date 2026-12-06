@@ -1,0 +1,40 @@
+# Local toolchains and secrets
+.tools/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+service-account*.json
+application_default_credentials.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Node / web
+node_modules/
+web/dist/
+*.tsbuildinfo
+
+# Firebase emulator
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+.firebase/
+emulator-data/
+
+live_smoke_reply.wav
+
+# Benchmark raw audio stays local unless a volunteer consented in writing
+bench/audio/
+bench/results/*.local.*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
